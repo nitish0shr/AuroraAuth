@@ -1,0 +1,4 @@
+{
+  "migration": "20250101000000_init",
+  "description": "Initial migration with all tables"
+}
